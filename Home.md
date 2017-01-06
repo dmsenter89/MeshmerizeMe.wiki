@@ -23,6 +23,8 @@ Aside from svg.path, the other dependencies are included with the Anaconda insta
     ```
     and hit enter to start the program.  
 
-1. Click on "Open Files" to load the input2d and svg files.
+1. Click on "Load SVG" to load the svg file you'd like to process. The corresponding `input2d` file must be in the same folder as the SVG and will be found and loaded automatically.
 
-The software then proceeds automatically to generate the vertex file.
+1. The software then proceeds to automatically generate the vertex file in the same folder as the svg and input2d files.
+
+1. The created geometry can be viewed by clicking `File->View Geometry`. The user then selects the `*.vertex` file to be plotted. The input2d file corresponding to that vertex file should be in the same folder. A matplotlib window will open with the vertex points plotted on a window sized according to the settings in the input2d file.
