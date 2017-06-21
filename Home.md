@@ -11,10 +11,21 @@ MeshmerizeMe is a Python script written for Python 3.x. In addition, it requires
 - [**PyQt5**](https://www.riverbankcomputing.com/software/pyqt/download5): for the GUI to work.
 - [**Svg.Path**](https://pypi.python.org/pypi/svg.path): to parse the SVG paths.
 - [**Matplotlib**](http://matplotlib.org/): For the plotting of the created vertices.
+- [**Tqdm**](https://github.com/tqdm/tqdm): for the progress bar when making vertices.
 
-Aside from svg.path, the other dependencies are included with the Anaconda installation (recommended for Windows users). The svg.path library can be installed from [pip](https://pypi.python.org/pypi/svg.path) or (for Arch Linux users) from the [AUR](https://aur.archlinux.org/packages/python-svg.path/).
 
+## For Linux Users
+Try your package manager or pip to install the dependencies.
 
+## For Windows Users
+All but two of the libraries used are included with Anaconda. To install the remaining use `conda`, e.g.
+```
+conda install tqdm
+```
+The `svg.path` library needs to be installed with pip:
+``` 
+pip install svg.path
+```
 
 # Usage
 1. Open the repository folder with a terminal emulator. At the prompt, type
