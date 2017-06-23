@@ -9,8 +9,9 @@ MeshmerizeMe also includes a tool that uses Matplotlib to allow the user to plot
 MeshmerizeMe is a Python script written for Python 3.x. In addition, it requires the following dependencies to work properly:
 
 - [**PyQt5**](https://pypi.python.org/pypi/PyQt5/5.8.2): for the GUI to work.
-- [**Svg.Path**](https://pypi.python.org/pypi/svg.path): to parse the SVG paths.
 - [**Matplotlib**](https://pypi.python.org/pypi/matplotlib/2.0.2): For the plotting of the created vertices.
+- [**Numpy**](https://pypi.python.org/pypi/numpy/1.13.0): Uses linspace.
+- [**Svg.Path**](https://pypi.python.org/pypi/svg.path): to parse the SVG paths.
 - [**Tqdm**](https://pypi.python.org/pypi/tqdm/4.14.0): for the progress bar when making vertices.
 
 
