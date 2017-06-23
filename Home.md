@@ -54,4 +54,4 @@ commandline the program will start in batch mode. If the user supplies the
 path to one or more file(s) on the commandline, MeshmerizeMe will proceed to
 process them.
 ```
-For detailed usage, check [this page]().
+For detailed usage, check out [[Detailed Usage]].
