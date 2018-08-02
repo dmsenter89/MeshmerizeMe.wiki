@@ -47,7 +47,6 @@ positional arguments:
 
 optional arguments:
   -h, --help        show this help message and exit
-  --gui             Start GUI mode. Ignores other parameters.
   -i, --input-file  Mesh SVG file(s). Default option. Exclusive with plot.
   -p, --plot        Plot existing .vertex file(s). Exclusive with input-file.
 
