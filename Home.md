@@ -32,6 +32,7 @@ pip install svg.path
 ```
 
 # Basic Usage
+
 ```
 MeshmerizeMe.py [-h] [--gui] [-i | -p] [fname [fname ...]]
 
@@ -55,4 +56,4 @@ commandline the program will start in batch mode. If the user supplies the
 path to one or more file(s) on the commandline, MeshmerizeMe will proceed to
 process them.
 ```
-For detailed usage, check out [[Detailed Usage]].
+For detailed usage, check out [[The MeshmerizeMe Script]].
