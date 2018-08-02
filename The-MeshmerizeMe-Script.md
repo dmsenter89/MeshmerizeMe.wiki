@@ -1,28 +1,20 @@
 # TL;DR
-The software is a Python script and comes with a shebang line. To create a mesh for the file simple.svg from the script folder (supplied with the repo), simply use one of these commands:
-```
-$ python MeshmerizeMe.py simple.svg
-$ ./MeshmerizeMe.py simple.svg
+The software is a Python script and installs itself into the path. To create a mesh for the file simple.svg from inside its folder, simply use:
+```bash
+$ MeshmerizeMe.py simple.svg
 ```
 That's it! Just make sure an input2d file is also present (one supplied with the repo for testing purposes).  
 
 # Basic Usage - Command-line
 MeshmerizeMe has two main command-line switches: `-i` or `--input-file` and `-p` or `--plot`. If neither is supplied, MeshmerizeMe will assume that you wanted `-i`. The switch is followed by one or more filenames, e.g.
-```
-$ ./MeshmerizeMe.py -i /home/user/test1/file1.svg /home/user/test2/file2.svg
+```bash
+$ MeshmerizeMe.py -i /home/user/test1/file1.svg /home/user/test2/file2.svg
 ```
 and so forth. MeshmerizeMe also features a batch-processing mode. If the filenames are omitted it will read files from stdin instead. For example, if you have a text file called myfiles.txt which has multiple files and paths (1 per line), you can call MeshmerizeMe as follows:
 ```
-$ ./MeshmerizeMe.py -i < myfiles.txt
+$ MeshmerizeMe.py -i < myfiles.txt
 ```
 Both modes function the same if the plotting option (`-p`) is specified. There's only one difference in plotting: if you specify the filenames on the command-line, each plot will be displayed. If you use batch-processing, the plots will be written to a png-file in the same folder as the .vertex files you plotted.
-
-# Basic Usage - GUI
-MeshmerizeMe also comes with a simple GUI, which may be deprecated in the future. To invoke the GUI, use the appropriate switch:
-```
-$ ./MeshmerizeMe.py --gui
-```
-To create a vertex file, click `File->Load SVG` and select a valid SVG file in the file dialog. To plot a vertex file, use `File->View Geometry (Lag Pts)` and select a valid .vertex file. Simple as that.
 
 # Some Notes
 Either give MeshmerizeMe *absolute paths* or paths that are relative to MeshmerizeMe, in which case you want to run the script from the folder in which you have stored the program. 
@@ -63,6 +55,5 @@ $ cat /path/to/MeshmerizeMe/myexperiments.txt
 Then all you need to do to run the experiments is this:
 ```
 $ cd /path/to/MeshmerizeMe/
-$ ./MeshmerizeMe.py < myexperiments.txt
+$ MeshmerizeMe < myexperiments.txt
 ```
-
