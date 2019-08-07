@@ -8,28 +8,6 @@ MeshmerizeMe is a software for the creation of 2D geometry files for use with [I
 
 The MeshmerizeMe script also includes a tool that uses Matplotlib to allow the user to plot the geometry created by MeshmerizeMe to visually verify. 
 
-# Dependencies
-MeshmerizeMe is a Python script written for Python 3.x but also supports Python 2.7.x. It requires the following external dependencies to work properly:
-
-- [**Matplotlib**](https://pypi.python.org/pypi/matplotlib/2.0.2): For the plotting of the created vertices.
-- [**Numpy**](https://pypi.python.org/pypi/numpy/1.13.0): Uses linspace.
-- **SciKit**
-- [**Svgpathtools**](https://pypi.org/project/svgpathtools/): to edit and parse SVG paths.
-- [**Tqdm**](https://pypi.python.org/pypi/tqdm/4.14.0): for the progress bar when making vertices.
-
-
-## For Linux Users
-Try your package manager or pip to install the dependencies.
-
-## For Mac and Windows Users
-All but two of the libraries used are included with Anaconda. To install tqdm use conda:
-```
-conda install tqdm
-```
-The svg.path library needs to be installed with pip:
-``` 
-pip install svg.path
-```
 
 # Basic Usage
 
