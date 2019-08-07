@@ -8,11 +8,40 @@ MeshmerizeMe is a software for the creation of 2D geometry files for use with [I
 
 The MeshmerizeMe script also includes a tool that uses Matplotlib to allow the user to plot the geometry created by MeshmerizeMe to visually verify. 
 
+## Input and Output
+- Input
+    - An input2d file for the simulation.
+    - An SVG file ___without___:
+        - Nested viewBoxes/viewPorts
+        - Nested `<svg>` elements
+        - Use of the "preserveAspectRatio" attribute
+        - Use of units other than pixels
+        - `<use>`, `<symbol>`, and `<def>` tags
+- Output
+    - A .vertex file that can be plotted and used as input for IB solvers.
 
-# Basic Usage
+## Usage:
+To convert image files into the intermediate SVG format, call the 
+`ContourizeMe` script. It will start a GUI for extracting contours. 
 
 ```
-MeshmerizeMe.py [-h] [--gui] [-i | -p] [fname [fname ...]]
+usage: ContourizeMe [-h] [--movie MOVIE] [--scale SCALE] image
+
+allows the user to slide to a values for 8-bit pixel thresholding
+
+positional arguments:
+  image
+
+optional arguments:
+  -h, --help     show this help message and exit
+  --movie MOVIE
+  --scale SCALE
+```
+
+Call the `MeshmerizeMe` script to mesh the resulting SVG files.
+
+```
+usage: MeshmerizeMe [-h] [-i | -p] [fname [fname ...]]
 
 Welcome to MeshmerizeMe. MeshmerizeMe is a Python script intended to assist
 with creating geometries for fluid simulations using IBAMR and IB2d. It uses a
@@ -33,4 +62,3 @@ commandline the program will start in batch mode. If the user supplies the
 path to one or more file(s) on the commandline, MeshmerizeMe will proceed to
 process them.
 ```
-For detailed usage, check out [[The MeshmerizeMe Script]].
