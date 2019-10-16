@@ -3,7 +3,7 @@ The software is a Python script and installs itself into the path. To create a m
 ```bash
 $ MeshmerizeMe.py simple.svg
 ```
-That's it! Just make sure an input2d file is also present (one supplied with the repo for testing purposes).  
+That's it! Just make sure an input2d file is also present in the same folder as the SVG image. The input2d file uses the same syntax as IB2d and IBAMR. This file needs to reflect the settings of the simulation you are interested in running, specifically the domain size (Lx and Ly) and the number of Eulerian grid points (Nx and Ny). A minimal input2d file is provided in the repo. 
 
 # Basic Usage - Command-line
 MeshmerizeMe has two main command-line switches: `-i` or `--input-file` and `-p` or `--plot`. If neither is supplied, MeshmerizeMe will assume that you wanted `-i`. The switch is followed by one or more filenames, e.g.
