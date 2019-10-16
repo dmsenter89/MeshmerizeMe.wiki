@@ -30,3 +30,20 @@ The top part of the GUI contains a total of six sliders used for threshhold sele
 - Grayscale (default): only the two left-most sliders will be active. They represent the lower and upper threshhold bounds, respectively.
 - RGB: the left two sliders represent the lower and upper red-scale bounds, the middle two represent the green-scale bounds, and the right two sliders represent the blue-scale bounds.
 - HSV: the left two sliders represent the lower and upper hue-scale bounds, the middle two represent the saturation-scale bounds, and the right two sliders represent the value-scale bounds.
+
+Threshholding is used to identify the OOI in the image. By adjusting the sliders, the user is determining the values that scale values that most closely correspond to the OOI. ContourizeMe then runs edge detection on this OOI. The currently identified OOI is indicated by the bright green line(s) in the image preview window.
+
+### Operations
+
+ContourizeMe implements three main parameterizations (grayscale, RGB, HSV) which can be selected with a drop-down menu. The result of this parameterization can be viewed by clicking *Show transformed image*. In addition to these parameterizations, the user can select various blur operations using the *Transforms* button. The available blur transforms are 
+
+- average blur
+- Gaussian blur
+- median blur
+- bilateral filter.
+
+Each of these transforms can be applied to obscure noise in the source image. Multiple transforms may be applid successively.
+
+The *Plot* operation will generate a plot of the Bezier curves found by the edge detection algorithm. This gives a preview of the SVG that will be generated. Creating this plot may take a moment, so please be patient after pressing the button.
+
+The SVG is saved by clicking the *Save to SVG* button.
