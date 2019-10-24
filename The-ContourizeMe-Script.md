@@ -16,6 +16,8 @@ optional arguments:
   --scale SCALE
 ```
 
+Various common image formats such as jpg, bmp, tiff, and HDR are supported. For a full listing, [see here](https://docs.opencv.org/4.1.2/d4/da8/group__imgcodecs.html#ga288b8b3da0892bd651fce07b3bbd3a56).
+
 # The GUI
 
 When invoked, ContourizeMe will open two windows - the main window through which you can interact with ContourizeMe, as well as a preview window which will display the chosen image as well as the detected contour in bright green.
@@ -23,7 +25,7 @@ When invoked, ContourizeMe will open two windows - the main window through which
 ## Main Window
 The main window when started looks like this:
 
-![Main Window](img/ct_Main.png)
+![Main Window](img/ct_Main_alt.png)
 
 The top part of the GUI contains a total of six sliders used for threshhold selection. Their usage depends on the selected parameterization. The labels will update depending on the selected parameterization.
 
@@ -31,7 +33,9 @@ The top part of the GUI contains a total of six sliders used for threshhold sele
 - RGB: the left two sliders represent the lower and upper red-scale bounds, the middle two represent the green-scale bounds, and the right two sliders represent the blue-scale bounds.
 - HSV: the left two sliders represent the lower and upper hue-scale bounds, the middle two represent the saturation-scale bounds, and the right two sliders represent the value-scale bounds.
 
-Threshholding is used to identify the OOI in the image. By adjusting the sliders, the user is determining the values that scale values that most closely correspond to the OOI. ContourizeMe then runs edge detection on this OOI. The currently identified OOI is indicated by the bright green line(s) in the image preview window.
+Threshholding is used to identify the object of interest (OOI) in the image. By adjusting the sliders, the user is determining the scale values that most closely correspond to the OOI. ContourizeMe then runs edge detection on this OOI. The currently identified OOI is indicated by the bright green line(s) in the image preview window.
+
+The slider labeled "Perimeter per Bezier" sets the approximately desired arc-length of the individual Bezier curves that will be exported to represent the detected edge(s). It may be set to values between 3 and 300.
 
 ### Operations
 
