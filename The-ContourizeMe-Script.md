@@ -48,6 +48,15 @@ The *Plot* operation will generate a plot of the Bezier curves found by the edge
 
 The SVG is saved by clicking the *Save to SVG* button.
 
+### Options
+
+The options window allows the user to set both general options as well as utilize a smoothing algorithm for the edges found by edge detection algorithm.
+
+![Main Window](img/ct_options.png)
+
+The only currently implemented smoothing method is an OpenCV implementation of the Chan-Vese level set algorithm ([see here](https://doi.org/10.1016/j.patcog.2009.08.002) for details). 
+
+
 # Filter Settings
 
 ## Average or Box Blur
