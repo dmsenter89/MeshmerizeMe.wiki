@@ -35,14 +35,14 @@ Threshholding is used to identify the OOI in the image. By adjusting the sliders
 
 ### Operations
 
-ContourizeMe implements three main parameterizations (grayscale, RGB, HSV) which can be selected with a drop-down menu. The result of this parameterization can be viewed by clicking *Show transformed image*. In addition to these parameterizations, the user can select various blur operations using the *Transforms* button. The available blur transforms are 
+ContourizeMe implements three main parameterizations (grayscale, RGB, HSV) which can be selected with a drop-down menu. The result of this parameterization can be viewed by clicking *Show transformed image*. In addition to these parameterizations, the user can select various blurring filters using the *Transforms* button. The available filters are 
 
-- average blur
-- Gaussian blur
-- median blur
-- bilateral filter.
+- [average blur](https://en.wikipedia.org/wiki/Box_blur)
+- [Gaussian blur](https://en.wikipedia.org/wiki/Gaussian_blur)
+- [median blur](https://en.wikipedia.org/wiki/Median_filter)
+- [bilateral filter](https://en.wikipedia.org/wiki/Bilateral_filter).
 
-Each of these transforms can be applied to obscure noise in the source image. Multiple transforms may be applid successively.
+Each of these can be applied to obscure noise in the source image. Multiple transforms may be applied successively to improve the quality of the source image.
 
 The *Plot* operation will generate a plot of the Bezier curves found by the edge detection algorithm. This gives a preview of the SVG that will be generated. Creating this plot may take a moment, so please be patient after pressing the button.
 
