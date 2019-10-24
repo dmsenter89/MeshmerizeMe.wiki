@@ -5,6 +5,11 @@ It is recommended to use the Anaconda Python distribution available [here](https
 
 Once Anaconda has been installed and MeshmerizeMe downloaded, open an Anaconda prompt and navigate to the MeshmerizeMe folder which contains the `setup.py` file. The command `pip install .` executed here will install the software. While MeshmerizeMe will only be available from the Anaconda prompt, the installation will only have to be executed once.
 
+MeshmerizeMe can be uninstalled by running `pip uninstall MeshmerizeMe` from the Anaconda prompt.
+
 ## Mac \& Linux
 
 Ensure that `pip` is available from the terminal. Then run `pip install .` from the MeshmerizeMe directory to install. Both the ContourizeMe and MeshmerizeMe scripts will be callable from the terminal thereafter.
+
+MeshmerizeMe can be uninstalled by running `pip uninstall MeshmerizeMe` from the terminal.
+
