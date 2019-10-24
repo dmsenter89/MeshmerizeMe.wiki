@@ -37,13 +37,29 @@ Threshholding is used to identify the OOI in the image. By adjusting the sliders
 
 ContourizeMe implements three main parameterizations (grayscale, RGB, HSV) which can be selected with a drop-down menu. The result of this parameterization can be viewed by clicking *Show transformed image*. In addition to these parameterizations, the user can select various blurring filters using the *Transforms* button. The available filters are 
 
-- [average blur](https://en.wikipedia.org/wiki/Box_blur)
-- [Gaussian blur](https://en.wikipedia.org/wiki/Gaussian_blur)
-- [median blur](https://en.wikipedia.org/wiki/Median_filter)
-- [bilateral filter](https://en.wikipedia.org/wiki/Bilateral_filter).
+- [average blur](#average-or-box-blur)
+- [Gaussian blur](#gaussian-blur)
+- [median blur](#median-blur)
+- [bilateral filter](#bilateral-filter).
 
-Each of these can be applied to obscure noise in the source image. Multiple transforms may be applied successively to improve the quality of the source image.
+Each of these can be applied to obscure noise in the source image. Multiple transforms may be applied successively to improve the quality of the source image. For more details, see the section on [Filter Settings](#filter-settings) below.
 
 The *Plot* operation will generate a plot of the Bezier curves found by the edge detection algorithm. This gives a preview of the SVG that will be generated. Creating this plot may take a moment, so please be patient after pressing the button.
 
 The SVG is saved by clicking the *Save to SVG* button.
+
+# Filter Settings
+
+## Average or Box Blur
+
+This transform implements an [average blur](https://en.wikipedia.org/wiki/Box_blur). In essence, a box of specified size (the "Kernel Size" parameter) moves over the image and the pixel value of the central element will be replaced by the average over the box. The default setting is 5 pixels, which creates a $5\times 5$ box of pixels. Kernel size should be a positive integer.
+
+## Gaussian Blur
+
+This transform implements a [Gaussian blur](https://en.wikipedia.org/wiki/Gaussian_blur). This filter convolves the source image with a Gaussian kernel. The default kernel size is 5, but may be specified by the user. The kernel size should be an odd, positive number. [See here](https://docs.opencv.org/master/d4/d86/group__imgproc__filter.html#gac05a120c1ae92a6060dd0db190a61afa) for details on the kernel. The parameters SigmaX and SigmaY determine the standard deviation of the sampled Gaussian function in the x and y directions, respectively.
+
+## Median Blur
+This transform implements a [median blur](https://en.wikipedia.org/wiki/Median_filter). This filter computes the medial of all pixels under the kernel area and replaces the central element by the median value. Kernel size must be an odd, positive integer.
+
+## Bilateral Filter
+This transform implements a [bilateral filter](https://en.wikipedia.org/wiki/Bilateral_filter). Kernel size is recommended to be set to an integer between 5 and 9 for this filter. The SigmaColor and SigmaSpace settings can be left the same. For more details, see the [OpenCV documentation](https://docs.opencv.org/master/d4/d86/group__imgproc__filter.html#ga9d7064d478c95d60003cf839430737ed) for this filter.
