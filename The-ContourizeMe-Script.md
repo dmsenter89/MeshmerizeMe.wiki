@@ -52,7 +52,7 @@ The SVG is saved by clicking the *Save to SVG* button.
 
 ## Average or Box Blur
 
-This transform implements an [average blur](https://en.wikipedia.org/wiki/Box_blur). In essence, a box of specified size (the "Kernel Size" parameter) moves over the image and the pixel value of the central element will be replaced by the average over the box. The default setting is 5 pixels, which creates a $$5 \times 5$$ box of pixels. Kernel size should be a positive integer.
+This transform implements an [average blur](https://en.wikipedia.org/wiki/Box_blur). In essence, a box of specified size (the "Kernel Size" parameter) moves over the image and the pixel value of the central element will be replaced by the average over the box. The default setting is 5 pixels, which creates a 5x5 box of pixels. Kernel size should be a positive integer.
 
 ## Gaussian Blur
 
