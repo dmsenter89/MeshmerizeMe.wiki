@@ -5,7 +5,7 @@ ContourizeMe is a GUI script that is invoked from the command line. The main arg
 ```
 usage: ContourizeMe [-h] [--movie MOVIE] [--scale SCALE] image
 
-allows the user to slide to a values for 8-bit pixel thresholding
+allows the user to slide to values for 8-bit pixel thresholding
 
 positional arguments:
   image
@@ -27,13 +27,13 @@ The main window when started looks like this:
 
 ![Main Window](img/ct_Main_alt.png)
 
-The top part of the GUI contains a total of six sliders used for threshhold selection. Their usage depends on the selected parameterization. The labels will update depending on the selected parameterization.
+The top part of the GUI contains a total of six sliders used for threshhold selection. Their usage depends on the selected parameterization (see below), and their labels will update to reflect this.
 
 - Grayscale (default): only the two left-most sliders will be active. They represent the lower and upper threshhold bounds, respectively.
 - RGB: the left two sliders represent the lower and upper red-scale bounds, the middle two represent the green-scale bounds, and the right two sliders represent the blue-scale bounds.
 - HSV: the left two sliders represent the lower and upper hue-scale bounds, the middle two represent the saturation-scale bounds, and the right two sliders represent the value-scale bounds.
 
-Threshholding is used to identify the object of interest (OOI) in the image. By adjusting the sliders, the user is determining the scale values that most closely correspond to the OOI. ContourizeMe then runs edge detection on this OOI. The currently identified OOI is indicated by the bright green line(s) in the image preview window.
+Thresholding is used to identify the object of interest (OOI) in the image. By adjusting the sliders, the user determines the scale values that most closely correspond to the OOI. ContourizeMe then runs edge detection on this OOI. The currently identified OOI is indicated by the bright green line(s) in the image preview window.
 
 The slider labeled "Perimeter per Bezier" sets the approximately desired arc-length of the individual Bezier curves that will be exported to represent the detected edge(s). It may be set to values between 3 and 300.
 
@@ -54,7 +54,7 @@ The SVG is saved by clicking the *Save to SVG* button.
 
 ### Options
 
-The options window allows the user to set both general options as well as utilize a smoothing algorithm for the edges found by edge detection algorithm.
+The options window allows the user to set both general options as well as utilize a smoothing algorithm for the edges found by the edge detection algorithm.
 
 ![Main Window](img/ct_options.png)
 
@@ -65,7 +65,7 @@ The only currently implemented smoothing method is an OpenCV implementation of t
 
 ## Average or Box Blur
 
-This transform implements an [average blur](https://en.wikipedia.org/wiki/Box_blur). In essence, a box of specified size (the "Kernel Size" parameter) moves over the image and the pixel value of the central element will be replaced by the average over the box. The default setting is 5 pixels, which creates a 5x5 box of pixels. Kernel size should be a positive integer.
+This transform implements an [average blur](https://en.wikipedia.org/wiki/Box_blur). In essence, a box of specified size (the "Kernel Size" parameter) moves over the image and the pixel value of the central element is replaced by the average over the box. The default setting is 5 pixels, which creates a 5x5 box of pixels. Kernel size should be a positive integer.
 
 ## Gaussian Blur
 
