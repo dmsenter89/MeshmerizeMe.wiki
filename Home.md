@@ -3,22 +3,8 @@ Welcome to the MeshmerizeMe wiki!
 # Summary 
 MeshmerizeMe is a software for the creation of 2D geometry files for use with [IB2d](https://github.com/nickabattista/IB2d) and [IBAMR](https://github.com/IBAMR/IBAMR). The software comes with two main scripts that will be installed into your system's path:
 
-- ContourizeMe: reads in an image file and uses automatic edge detection to extract contours of interest into an SVG file.
-- MeshmerizeMe: processes SVG files and IB2d style `input2d` files to create *.vertex files describing the geometry of the SVG file at the appropriate resolution.
-
-The MeshmerizeMe script also includes a tool that uses Matplotlib to allow the user to plot the geometry created by MeshmerizeMe to visually verify. 
-
-## Input and Output
-- Input
-    - An input2d file for the simulation.
-    - An SVG file ___without___:
-        - Nested viewBoxes/viewPorts
-        - Nested `<svg>` elements
-        - Use of the "preserveAspectRatio" attribute
-        - Use of units other than pixels
-        - `<use>`, `<symbol>`, and `<def>` tags
-- Output
-    - A .vertex file that can be plotted and used as input for IB solvers.
+- ContourizeMe: provides a graphical interface to automatically extract contours from an image into an SVG file based on adjustable parameters.
+- MeshmerizeMe: creates *.vertex files describing the geometry of SVG images at the appropriate resolution according to an IB2d style `input2d` file. This script can also plot the resulting vertices for visual verification of their accuracy.
 
 ## Usage:
 To convert image files into the intermediate SVG format, call the 
@@ -27,7 +13,7 @@ To convert image files into the intermediate SVG format, call the
 ```
 usage: ContourizeMe [-h] [--movie MOVIE] [--scale SCALE] image
 
-allows the user to slide to a values for 8-bit pixel thresholding
+allows the user to slide to values for 8-bit pixel thresholding
 
 positional arguments:
   image
