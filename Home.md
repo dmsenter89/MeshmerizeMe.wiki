@@ -3,7 +3,7 @@ Welcome to the MeshmerizeMe wiki!
 # Summary 
 MeshmerizeMe is a software for the creation of 2D geometry files for use with [IB2d](https://github.com/nickabattista/IB2d) and [IBAMR](https://github.com/IBAMR/IBAMR). The software comes with two main scripts that will be installed into your system's path:
 
-- ContourizeMe: read in an image file and use automatic edge detection to extract contours of interest into an SVG file.
+- ContourizeMe: reads in an image file and use automatic edge detection to extract contours of interest into an SVG file.
 - MeshmerizeMe: processes SVG files and IB2d style `input2d` files to create *.vertex files describing the geometry of the SVG file at the appropriate resolution.
 
 The MeshmerizeMe script also includes a tool that uses Matplotlib to allow the user to plot the geometry created by MeshmerizeMe to visually verify. 
