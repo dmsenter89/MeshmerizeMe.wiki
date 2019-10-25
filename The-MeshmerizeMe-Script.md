@@ -57,3 +57,11 @@ Then all you need to do to run the experiments is this:
 $ cd /path/to/MeshmerizeMe/
 $ MeshmerizeMe < myexperiments.txt
 ```
+
+# Limitations
+MeshmerizeMe does not currently support SVG files containing any of the following:
+- Nested viewBoxes/viewPorts
+- Nested `<svg>` elements
+- Use of the "preserveAspectRatio" attribute
+- Use of units other than pixels
+- `<use>`, `<symbol>`, and `<def>` tags
