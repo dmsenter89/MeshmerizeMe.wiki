@@ -27,7 +27,7 @@ optional arguments:
 Call the `MeshmerizeMe` script to mesh the resulting SVG files.
 
 ```
-usage: MeshmerizeMe [-h] [-i | -p] [fname [fname ...]]
+usage: MeshmerizeMe [-h] [-p] [fname [fname ...]]
 
 Welcome to MeshmerizeMe. MeshmerizeMe is a Python script intended to assist
 with creating geometries for fluid simulations using IBAMR and IB2d. It uses a
@@ -40,8 +40,7 @@ positional arguments:
 
 optional arguments:
   -h, --help        show this help message and exit
-  -i, --input-file  Mesh SVG file(s). Default option. Exclusive with plot.
-  -p, --plot        Plot existing .vertex file(s). Exclusive with input-file.
+  -p, --plot            Plot existing .vertex file(s). (default: False)
 
 Note that the file argument is optional. If no file is specified on the
 commandline the program will start in batch mode. If the user supplies the
