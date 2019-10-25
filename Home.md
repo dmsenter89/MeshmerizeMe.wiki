@@ -40,7 +40,7 @@ positional arguments:
 
 optional arguments:
   -h, --help        show this help message and exit
-  -p, --plot            Plot existing .vertex file(s). (default: False)
+  -p, --plot        Plot existing .vertex file(s). (default: False)
 
 Note that the file argument is optional. If no file is specified on the
 commandline the program will start in batch mode. If the user supplies the
