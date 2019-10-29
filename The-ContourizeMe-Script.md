@@ -3,17 +3,16 @@
 ContourizeMe is a GUI script that is invoked from the command line. The main argument to ContourizeMe is the path to the image file the user would like to detect edges in.  
 
 ```
-usage: ContourizeMe [-h] [--movie MOVIE] [--scale SCALE] image
+usage: ContourizeMe [-h] image
 
-allows the user to slide to values for 8-bit pixel thresholding
+allows the user to slide to a values for 8-bit pixel thresholding
 
 positional arguments:
   image
 
 optional arguments:
-  -h, --help     show this help message and exit
-  --movie MOVIE
-  --scale SCALE
+  -h, --help  show this help message and exit
+
 ```
 
 Various common image formats such as jpg, bmp, tiff, and HDR are supported. For a full listing, [see here](https://docs.opencv.org/4.1.2/d4/da8/group__imgcodecs.html#ga288b8b3da0892bd651fce07b3bbd3a56).

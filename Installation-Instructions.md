@@ -12,4 +12,3 @@ MeshmerizeMe can be uninstalled by running `pip uninstall MeshmerizeMe` from the
 Ensure that `pip` is available from the terminal. Then run `pip install .` from the MeshmerizeMe directory to install. Both the ContourizeMe and MeshmerizeMe scripts will be callable from the terminal thereafter.
 
 MeshmerizeMe can be uninstalled by running `pip uninstall MeshmerizeMe` from the terminal.
-
